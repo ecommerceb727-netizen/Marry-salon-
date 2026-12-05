@@ -1,0 +1,6 @@
+{
+  "name": "Maison Amarante",
+  "description": "Luxury haute beauty salon and hair atelier offering bespoke facial rituals, bridal artistry, dimensional color, and private spa suites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
